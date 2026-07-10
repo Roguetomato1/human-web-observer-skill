@@ -1,0 +1,12 @@
+{
+  "name": "human-web-observer-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/observe.mjs --self-check"
+  },
+  "dependencies": {
+    "playwright": "1.61.1"
+  }
+}

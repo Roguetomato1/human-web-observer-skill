@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Web Observer"
+  short_description: "See web pages through screenshots and DOM evidence"
+  default_prompt: "Use $human-web-observer to inspect this webpage as a person would see it."
